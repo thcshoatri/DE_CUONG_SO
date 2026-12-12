@@ -403,7 +403,7 @@ function viewKhoi(){
     else if(m.ready)g+='<a class="tile" href="#khoi'+S.khoi+'/khtn/kt"><b>'+m.name+'</b><span>Kiến thức · Trắc nghiệm · Tự luận</span></a>';
     else g+='<div class="tile off"><b>'+m.name+'</b><span class="soon">Sắp có</span></div>';
   });
-  return '<p class="crumb"><a href="#">← Trang chủ</a></p><h2 style="margin:.2rem 0">Khối '+S.khoi+' – Các môn tính điểm</h2><a class="gbtn" href="trochoi.html#khoi'+S.khoi+'" style="background:linear-gradient(135deg,#ea580c,#db2777)">🎯 Đấu trường trắc nghiệm – cả 8 môn<span>Chơi trên điện thoại: chọn đáp án, giữ chuỗi đúng, nhận huy hiệu</span></a><a class="gbtn" href="#khoi'+S.khoi+'/khtn/choi">🎮 Hành trình ôn tập KHTN – vừa học vừa chơi<span>Đã hoàn thành '+pct(gAll(S.khoi))+'% · làm đúng từng câu để lấy điểm</span></a><div class="grid">'+g+'</div>';
+  return '<p class="crumb"><a href="#">← Trang chủ</a></p><h2 style="margin:.2rem 0">Khối '+S.khoi+' – Các môn tính điểm</h2><a class="gbtn" href="trochoi.html#khoi'+S.khoi+'" style="background:linear-gradient(135deg,#ea580c,#db2777)">🎯 Đấu trường trắc nghiệm – cả 8 môn<span>Chơi trên điện thoại: chọn đáp án, giữ chuỗi đúng, nhận huy hiệu</span></a><div class="grid">'+g+'</div>';
 }
 function listFor(){
   var q=S.q.trim().toLowerCase();
